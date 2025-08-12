@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    
+    <header>
+        <img src="logo.jpg" alt="Passio Yosra Logo" class="logo">
+        <nav>
+            <a href="index.html" >Home</a>
+            <a href="products.html" >Products</a>
+            <a href="cart.html" >Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h2>Your Cart</h2>
+        <ul id="cart-items"></ul>
+        <h3>Total: <span id="total">0</span> EGP</h3>
+        
+<form id="checkout-form" action="https://formspree.io/f/mnnzwdvb" method="POST">
+  <input type="hidden" name="Order Number" id="order-number">
+  <label for="customer-email">Your Email:</label>
+  <input type="email" id="customer-email" name="Customer Email" required>
+  <label for="cart-data">Order Details:</label>
+  <textarea id="cart-data" name="Order Details" readonly></textarea>
+  <button type="submit">Place Order</button>
+</form>
+
+    </main>
+    <footer>
+        <p>&copy; 2025 My Shop. All rights reserved.</p>
+    </footer>
+</body>
+</html>

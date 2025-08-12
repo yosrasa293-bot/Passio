@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Bags - Products</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="logo.jpg" alt="Passio Yosra Logo" class="logo">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html" class="active">Products</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Our WhatsApp Collection</h2>
+        <div class="products-grid">
+            <div class="product" data-id="bag1" data-price="500">
+                <a href="bag1.html"><img src="bag1_whatsapp.jpg" alt="Bag 1"></a>
+                <h3>Bag 1</h3>
+                <p>500 EGP</p>
+                <button onclick="addToCart('bag1', 'Bag 1', 500)">Add to Cart</button>
+            </div>
+
+            <div class="product" data-id="bag2" data-price="500">
+                <a href="bag2.html"><img src="bag2_whatsapp.jpg" alt="Bag 2"></a>
+                <h3>Bag 2</h3>
+                <p>500 EGP</p>
+                <button onclick="addToCart('bag2', 'Bag 2', 500)">Add to Cart</button>
+            </div>
+
+            <div class="product" data-id="bag3" data-price="500">
+                <a href="bag3.html"><img src="bag3_whatsapp.jpg" alt="Bag 3"></a>
+                <h3>Bag 3</h3>
+                <p>500 EGP</p>
+                <button onclick="addToCart('bag3', 'Bag 3', 500)">Add to Cart</button>
+            </div>
+        </div>
+
+        <h2>Other Products</h2>
+        <div class="products-grid">
+            <!-- existing products kept below -->
+            <div class="product" data-name="Travel Backpack" data-price="79.99">
+                <img src="bag4.jpg" alt="Travel Backpack">
+                <h3>Travel Backpack</h3>
+                <p>$79.99</p>
+                <button onclick="addToCart('Travel Backpack', 'Travel Backpack', 79.99)">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Passio Yosra. All rights reserved.</p>
+    </footer>
+</body>
+</html>
